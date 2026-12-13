@@ -1,6 +1,6 @@
 # Hi, I am Siddharth Gupta
 
-I am a statistician and analytics consultant with 20+ years of experience.
+I am a statistician and analytics consultant. I have worked in research and analytics since 2018.
 I help students, researchers and businesses make sense of data.
 I work in Python, R, SPSS, Stata, SQL and Power BI.
 
